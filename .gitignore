@@ -1,0 +1,34 @@
+# Foldery, które Unity tworzy samo
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Pliki edytorów kodu (Unity generuje je od nowa)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+
+# Kopie zapasowe Blendera
+*.blend1
+*.blend2
+
+# Gotowe paczki i pliki systemowe
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+Thumbs.db
+Desktop.ini
+.DS_Store
